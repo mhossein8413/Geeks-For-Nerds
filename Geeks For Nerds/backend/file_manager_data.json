@@ -1,0 +1,54 @@
+{
+    "name": "Root",
+    "subdirectories": [
+        {
+            "name": "Document",
+            "subdirectories": [],
+            "files": [
+                {
+                    "name": "document1.txt",
+                    "size": 1024,
+                    "creation_date": "2025-01-24 18:04:43",
+                    "format": "txt"
+                }
+            ],
+            "dependencies": []
+        },
+        {
+            "name": "Projects",
+            "subdirectories": [],
+            "files": [
+                {
+                    "name": "project1.html",
+                    "size": 1024,
+                    "creation_date": "2025-01-24 18:04:13",
+                    "format": "html"
+                },
+                {
+                    "name": "icon.png",
+                    "size": 2048,
+                    "creation_date": "2025-01-24 18:04:25",
+                    "format": "img"
+                }
+            ],
+            "dependencies": [
+                "Document"
+            ]
+        }
+    ],
+    "files": [
+        {
+            "name": "image.png",
+            "size": 2048,
+            "creation_date": "2025-01-24 17:14:31",
+            "format": "img"
+        },
+        {
+            "name": "data.html",
+            "size": 1024,
+            "creation_date": "2025-01-24 18:03:54",
+            "format": "html"
+        }
+    ],
+    "dependencies": []
+}
